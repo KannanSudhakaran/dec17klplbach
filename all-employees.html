@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Employees</title>
+<style>
+  :root {
+    --primary: #1f3a5f;
+    --accent: #2e6da4;
+    --border: #d9e1ec;
+    --stripe: #f5f8fc;
+    --text: #1d2733;
+    --muted: #5b6878;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 24px;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: #ffffff;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+  header {
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0; font-size: 26px; color: var(--primary); }
+  .meta { margin-top: 6px; font-size: 14px; color: var(--muted); }
+  .summary {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 16px;
+    background: var(--stripe);
+    border-left: 4px solid var(--accent);
+    font-size: 14px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  }
+  thead th {
+    background: var(--primary);
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+    padding: 12px 14px;
+    letter-spacing: 0.02em;
+  }
+  tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  tbody tr:nth-child(even) { background: var(--stripe); }
+  tbody tr:hover { background: #e9f1fa; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .muted { color: var(--muted); }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #e3ecf7;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>All Employees</h1>
+    <div class="meta">Source: my-custom-emp-klpl-server (get_all_employees)</div>
+  </header>
+
+  <div class="summary"><strong>Total employees:</strong> 15</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Emp No</th>
+        <th>Name</th>
+        <th>Job Title</th>
+        <th>Manager Emp No</th>
+        <th>Dept No</th>
+        <th>Hire Date</th>
+        <th class="num">Salary</th>
+        <th class="num">Commission</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>7839</td><td>KING</td><td><span class="badge">PRESIDENT</span></td><td class="muted">—</td><td>10</td><td>1981-11-17</td><td class="num">5,000</td><td class="num muted">—</td></tr>
+      <tr><td>7698</td><td>BLAKE</td><td><span class="badge">MANAGER</span></td><td>7839</td><td>30</td><td>1981-05-01</td><td class="num">2,850</td><td class="num muted">—</td></tr>
+      <tr><td>7782</td><td>CLARK</td><td><span class="badge">MANAGER</span></td><td>7839</td><td>10</td><td>1981-06-09</td><td class="num">2,450</td><td class="num muted">—</td></tr>
+      <tr><td>7566</td><td>JONES</td><td><span class="badge">MANAGER</span></td><td>7839</td><td>20</td><td>1981-04-02</td><td class="num">2,975</td><td class="num muted">—</td></tr>
+      <tr><td>7654</td><td>MARTIN</td><td><span class="badge">SALESMAN</span></td><td>7698</td><td>30</td><td>1981-09-28</td><td class="num">1,250</td><td class="num">1,400</td></tr>
+      <tr><td>7499</td><td>ALLEN</td><td><span class="badge">SALESMAN</span></td><td>7698</td><td>30</td><td>1981-02-20</td><td class="num">1,600</td><td class="num">300</td></tr>
+      <tr><td>7844</td><td>TURNER</td><td><span class="badge">SALESMAN</span></td><td>7698</td><td>30</td><td>1981-09-08</td><td class="num">1,500</td><td class="num">0</td></tr>
+      <tr><td>7900</td><td>JAMES</td><td><span class="badge">CLERK</span></td><td>7698</td><td>30</td><td>1981-12-03</td><td class="num">950</td><td class="num muted">—</td></tr>
+      <tr><td>7521</td><td>WARD</td><td><span class="badge">SALESMAN</span></td><td>7698</td><td>30</td><td>1981-02-22</td><td class="num">1,250</td><td class="num">500</td></tr>
+      <tr><td>7902</td><td>FORD</td><td><span class="badge">ANALYST</span></td><td>7566</td><td>20</td><td>1981-12-03</td><td class="num">3,000</td><td class="num muted">—</td></tr>
+      <tr><td>7369</td><td>SMITH</td><td><span class="badge">CLERK</span></td><td>7902</td><td>20</td><td>1980-12-17</td><td class="num">800</td><td class="num muted">—</td></tr>
+      <tr><td>7788</td><td>SCOTT</td><td><span class="badge">ANALYST</span></td><td>7566</td><td>20</td><td>1982-12-09</td><td class="num">3,000</td><td class="num muted">—</td></tr>
+      <tr><td>7876</td><td>ADAMS</td><td><span class="badge">CLERK</span></td><td>7788</td><td>20</td><td>1983-01-12</td><td class="num">1,100</td><td class="num muted">—</td></tr>
+      <tr><td>7934</td><td>MILLER</td><td><span class="badge">CLERK</span></td><td>7782</td><td>10</td><td>1982-01-23</td><td class="num">1,300</td><td class="num muted">—</td></tr>
+      <tr><td>7935</td><td>Norizuan</td><td><span class="badge">SENIOR DEVELOPER</span></td><td>7839</td><td>10</td><td>2026-12-16</td><td class="num">8,500</td><td class="num muted">—</td></tr>
+      <tr><td>7936</td><td>Yi Hao</td><td><span class="badge">DEVELOPER</span></td><td>7935</td><td>10</td><td>2026-12-16</td><td class="num">6,200</td><td class="num muted">—</td></tr>
+    </tbody>
+  </table>
+
+  <footer>Generated on 2026-12-17</footer>
+</div>
+</body>
+</html>

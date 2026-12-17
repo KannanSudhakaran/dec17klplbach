@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"my-custom-emp-klpl-server": {
+			"url": "https://ksprojects-mcp-webapi-endpoint-demo-d2fqdvfhheh0cfej.westus-01.azurewebsites.net/mcp",
+			"type": "http"
+		},
+		"my-custom-klpl-github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    }
+	}
+}
